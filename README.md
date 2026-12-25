@@ -14,7 +14,7 @@ I manage investment fund products and their ecosystem at a bank in Argentina, le
 | [Tenglo](https://tenglo.app) | Online catalog for neighborhood shops. Orders arrive, itemized, on the shop's WhatsApp. New sign-ups are paused. | Angular, NestJS, PostgreSQL, Redis |
 | [Zero Waste Chef](https://zerowastechef.app) | Kitchen assistant that starts from what is already in the fridge and shows what expires first. | Next.js, React, Supabase |
 
-Their source code is private. The code of [my website](https://github.com/bmagario/brian-magario) is public, including the brief I wrote to build it with Claude Code.
+Their source code is private. I wrote the brief for [my website](https://www.brianmagario.com) and built it with Claude Code.
 
 ## What I work with
 
